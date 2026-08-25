@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pipeline — AI CRM Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="bgGrid"></div>
+<div id="bgOrbs"></div>
+<div id="petals"></div>
+
+<div class="app-shell">
+  <header>
+    <div class="brand">
+      <div class="brand-badge">🌼</div>
+      <div>
+        <h1>Pipeline</h1>
+        <p>AI CRM Assistant · grounded in your data, never guesses</p>
+      </div>
+    </div>
+    <div class="stat-strip" id="statStrip"></div>
+  </header>
+
+  <main>
+    <div class="chat-panel">
+      <div class="messages" id="messages"></div>
+      <div class="composer">
+        <div class="quick-row" id="quickRow"></div>
+        <div class="input-row">
+          <input id="chatInput" type="text" placeholder="Ask about leads, deals, or tell me to update something…" autocomplete="off"/>
+          <button class="send-btn" id="sendBtn">➤</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-panel">
+      <div class="card">
+        <h3>📊 Pipeline snapshot</h3>
+        <div id="pipelineBreakdown"></div>
+        <div class="bar-bg" id="pipelineBar"></div>
+      </div>
+      <div class="card">
+        <h3>💡 Try asking</h3>
+        <div class="example-list" id="exampleList"></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
